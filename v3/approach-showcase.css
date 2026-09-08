@@ -33,6 +33,7 @@
 }
 
 .approach-showcase__visual img {
+  content: url('../assets/industry-technology.png');
   display: block;
   width: 100%;
   border-radius: 28px;
