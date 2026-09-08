@@ -19,7 +19,7 @@ body:has(.page-intro) header.is-solid .nav-cta { border-color: #6e8798; }
 body:has(.page-intro) footer { display: none; }
 
 body:has(.offer-grid) .page-intro { background: linear-gradient(90deg, rgba(8, 27, 42, .8) 0%, rgba(8, 27, 42, .48) 46%, rgba(8, 27, 42, .12) 75%), url('../assets/services-hero-photo.png') center / cover no-repeat !important; }
-body:has(.industry-grid) .page-intro { background: linear-gradient(90deg, rgba(8, 27, 42, .82) 0%, rgba(8, 27, 42, .5) 46%, rgba(8, 27, 42, .12) 75%), url('../assets/industries-hero-photo.png') center / cover no-repeat !important; }
+body:has(.industries-explorer) .page-intro { background: linear-gradient(90deg, rgba(5, 27, 51, .94) 0%, rgba(5, 27, 51, .72) 42%, rgba(5, 27, 51, .12) 72%), url('../assets/industries-overview-hero.png') center / cover no-repeat !important; }
 
 /* About carries the same blue-to-cyan canvas used on the home service section. */
 body:has(.problem) .page-intro {
@@ -66,4 +66,29 @@ body:has(#approach) .approach .steps, body:has(#approach) .approach .steps artic
 }
 
 .industry-grid { border-top: 0; }
+
+/* Interactive industry selector and middle-page spotlight. */
+.industries-explorer { background: #f1f7fb; }
+.industries-explorer__intro { max-width: 680px; }
+.industries-explorer__intro h2 { margin: 0; color: #16344a; font-size: clamp(2.35rem, 3.45vw, 3.8rem); line-height: 1.02; }
+.industries-explorer__intro > p:not(.eyebrow) { margin: 18px 0 0; color: #5d7789; max-width: 52ch; }
+.industry-selector { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 38px 0 28px; }
+.industry-selector__button { min-height: 124px; padding: 18px; border: 1px solid #cfe0eb; border-radius: 16px; background: rgba(255,255,255,.78); color: #16344a; font: inherit; font-weight: 700; text-align: left; cursor: pointer; transition: border-color .18s ease, background .18s ease, color .18s ease, transform .18s ease; }
+.industry-selector__button:hover { transform: translateY(-2px); border-color: #77bde1; }
+.industry-selector__button.is-active { background: #16344a; border-color: #16344a; color: #fff; }
+.industry-selector__button span { display: block; margin-bottom: 14px; color: #409bcb; font-size: .75rem; letter-spacing: .12em; }
+.industry-selector__button.is-active span { color: #9fdcf7; }
+.industry-selector__icon { display: block; width: 27px; height: 27px; margin-bottom: 12px; color: #168bc0; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.industry-selector__button.is-active .industry-selector__icon { color: #a9e5ff; }
+.industry-spotlight { display: grid; grid-template-columns: minmax(0, .9fr) minmax(260px, .8fr) minmax(0, .72fr); align-items: center; gap: clamp(24px, 4vw, 56px); padding: clamp(28px, 4vw, 52px); border-radius: 24px; background: #fff; box-shadow: 0 20px 48px rgba(23, 61, 84, .11); }
+.industry-spotlight__copy h3 { margin: 0 0 14px; color: #16344a; font-size: clamp(1.8rem, 2.5vw, 2.65rem); letter-spacing: -.05em; }
+.industry-spotlight__copy > p:not(.eyebrow) { margin: 0 0 24px; color: #5d7789; line-height: 1.6; }
+.industry-spotlight__copy .button { background: #1d6d93; color: #fff; }
+.industry-spotlight__visual { margin: 0; overflow: hidden; border-radius: 18px; aspect-ratio: 1 / .82; background: #dcebf4; }
+.industry-spotlight__visual img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.industry-spotlight__features { list-style: none; margin: 0; padding: 0 0 0 24px; border-left: 1px solid #cfe0eb; }
+.industry-spotlight__features li { position: relative; padding: 14px 0 14px 28px; color: #16344a; font-size: .95rem; font-weight: 600; line-height: 1.4; }
+.industry-spotlight__features li::before { content: "✦"; position: absolute; left: 0; color: #409bcb; }
+@media (max-width: 900px) { .industry-selector { grid-template-columns: repeat(2, minmax(0, 1fr)); } .industry-spotlight { grid-template-columns: 1fr 1fr; } .industry-spotlight__features { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); padding: 0; border: 0; border-top: 1px solid #cfe0eb; } }
+@media (max-width: 620px) { .industry-selector, .industry-spotlight { grid-template-columns: 1fr; } .industry-spotlight__features { grid-column: auto; grid-template-columns: 1fr; } }
 @media (max-width: 800px) { .page-intro { min-height: 720px; padding: 130px 0 58px; background-position: 60% center !important; } .page-intro h1 { max-width: none; } .page-intro img { max-height: none; } }
