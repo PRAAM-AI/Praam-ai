@@ -6,6 +6,8 @@
   const pageIntro = document.querySelector(".page-intro");
   const contactHero = document.querySelector(".contact-mono .mono-hero");
   const band = homeHero || pageIntro || contactHero;
+  // Light content inside the band (the contact form card) that the header must not sit over transparently.
+  const lightInBand = document.querySelector(".contact-mono .mono-card");
 
   const nav = header.querySelector("nav");
   const mobileQuery = window.matchMedia("(max-width: 800px)");
@@ -13,7 +15,11 @@
 
   const update = () => {
     const y = window.scrollY || 0;
-    const threshold = band ? Math.max(120, band.offsetHeight * 0.55) : 40;
+    let threshold = band ? Math.max(120, band.offsetHeight * 0.55) : 40;
+    if (lightInBand) {
+      const lightTop = lightInBand.getBoundingClientRect().top + y - header.offsetHeight;
+      threshold = Math.max(40, Math.min(threshold, lightTop));
+    }
     // Keep the header solid while the mobile menu is open so the links stay readable.
     const solid = menuOpen || y > threshold;
     header.classList.toggle("is-light", solid);
