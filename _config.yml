@@ -1,0 +1,15 @@
+# GitHub Pages build settings.
+# Only the website itself is published; repository and server files stay out of praamai.com.
+exclude:
+  - README.md
+  - DEPLOY.md
+  - SECURITY.md
+  - LICENSE
+  - Makefile
+  - Dockerfile
+  - docker-compose.yml
+  - docker-compose.prod.yml
+  - nginx.conf
+  - Caddyfile
+  - case-studies
+  - solutions
