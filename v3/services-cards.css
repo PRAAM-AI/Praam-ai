@@ -14,9 +14,9 @@
 .services .cards article:nth-child(even) { margin-top: 54px; }
 .services .cards article::before { display: block; margin-bottom: 28px; color: #1886b7; font-size: 30px; line-height: 1; }
 .services .cards article:nth-child(1)::before { content: "◌"; }
-.services .cards article:nth-child(2)::before { content: "✚"; }
-.services .cards article:nth-child(3)::before { content: "◇"; }
-.services .cards article:nth-child(4)::before { content: "⌘"; }
+.services .cards article:nth-child(2)::before { content: "◇"; }
+.services .cards article:nth-child(3)::before { content: "◎"; }
+.services .cards article:nth-child(4)::before { content: "✚"; }
 .services .cards article > span { display: none; }
 .services .cards h3 { margin: 0 0 6px; font-size: 24px; }
 .services .cards p { margin-top: 24px; }

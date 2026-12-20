@@ -136,3 +136,14 @@ main > section .heading h2,
 /* Home: link to the full product list. */
 .all-products { margin: 34px 0 0; text-align: center; }
 .all-products a { color: #7dd3f5; font-weight: 800; font-size: .95rem; }
+
+/* Product status labels, used on every page. */
+.status-badge { flex: none; display: inline-block; padding: 4px 9px; border-radius: 999px; font-size: .68rem; font-weight: 800; letter-spacing: .04em; line-height: 1.3; white-space: nowrap; }
+.status-badge.status-pilot { background: #dff1fb; color: #145f83; }
+.status-badge.status-mvp { background: #e1f3ea; color: #1d6b47; }
+.status-badge.status-proto { background: #eee8fb; color: #5a3f99; }
+.status-badge.status-poc { background: #fdf0dc; color: #8a5a12; }
+.status-badge.status-dev { background: #e9eef3; color: #4c6273; }
+.cards .card-status { margin-top: 14px; }
+#industry-status { margin: 6px 0 2px; }
+.inline-link { color: #1677a6; font-weight: 800; white-space: nowrap; }

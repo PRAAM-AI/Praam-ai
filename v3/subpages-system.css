@@ -121,15 +121,9 @@ body:has(#approach) .approach .steps, body:has(#approach) .approach .steps artic
 .products--alt { background: #eaf2f8; }
 .offer-grid .card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
 .offer-grid .card-top .product-tag { margin: 0; }
-.status-badge { flex: none; padding: 4px 9px; border-radius: 999px; font-size: .68rem; font-weight: 800; letter-spacing: .04em; white-space: nowrap; }
-.status-mvp { background: #e1f3ea; color: #1d6b47; }
-.status-poc { background: #fdf0dc; color: #8a5a12; }
-.status-dev { background: #e9eef3; color: #4c6273; }
 /* The compact intro is always plain navy, even on pages that use the services card grid. */
 body:has(.page-intro) .page-intro.page-intro--compact { background: var(--praam-navy-deep, #0b2435) !important; }
 @media (min-width: 901px) { #lab .offer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-.status-pilot { background: #dff1fb; color: #145f83; }
-.status-proto { background: #eee8fb; color: #5a3f99; }
 .status-key { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 22px; padding: 0; margin: 26px 0 0; color: rgba(255, 255, 255, .82); font-size: .85rem; }
 .status-key li { display: flex; align-items: center; gap: 8px; }
 @media (min-width: 901px) { #platforms .offer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }

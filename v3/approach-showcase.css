@@ -150,3 +150,6 @@
     border-top: 1px solid #c5d6de;
   }
 }
+
+/* On phones, let "AI doesn’t need to be added." wrap naturally instead of breaking after "need". */
+@media (max-width: 800px) { .approach-showcase__copy h2 br:first-of-type { display: none; } }
