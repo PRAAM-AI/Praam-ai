@@ -13,17 +13,17 @@ body:has(.page-intro) header .logo img { content: normal; filter: none; }
 body:has(.page-intro) header nav a, body:has(.page-intro) header nav a:hover, body:has(.page-intro) header nav a[aria-current="page"] { color: rgba(255, 255, 255, .94); }
 body:has(.page-intro) header .nav-cta { color: #fff; border-color: rgba(255, 255, 255, .7); }
 body:has(.page-intro) header.is-solid { background: #fff; border-bottom-color: rgba(18, 45, 66, .1); }
-body:has(.page-intro) header.is-solid .logo img { content: url('../assets/logo-praam-light.png'); filter: none; }
+body:has(.page-intro) header.is-solid .logo img { content: url('../assets/logo-praam-light.webp'); filter: none; }
 body:has(.page-intro) header.is-solid nav a, body:has(.page-intro) header.is-solid nav a:hover, body:has(.page-intro) header.is-solid nav a[aria-current="page"], body:has(.page-intro) header.is-solid .nav-cta { color: #122d42; }
 body:has(.page-intro) header.is-solid .nav-cta { border-color: #6e8798; }
 body:has(.page-intro) footer { display: none; }
 
-body:has(.offer-grid) .page-intro { background: linear-gradient(90deg, rgba(8, 27, 42, .8) 0%, rgba(8, 27, 42, .48) 46%, rgba(8, 27, 42, .12) 75%), url('../assets/services-hero-photo.png') center / cover no-repeat !important; }
-body:has(.industries-explorer) .page-intro { background: linear-gradient(90deg, rgba(5, 27, 51, .94) 0%, rgba(5, 27, 51, .72) 42%, rgba(5, 27, 51, .12) 72%), url('../assets/industries-overview-hero.png') center / cover no-repeat !important; }
+body:has(.offer-grid) .page-intro { background: linear-gradient(90deg, rgba(8, 27, 42, .8) 0%, rgba(8, 27, 42, .48) 46%, rgba(8, 27, 42, .12) 75%), url('../assets/services-hero-photo.webp') center / cover no-repeat !important; }
+body:has(.industries-explorer) .page-intro { background: linear-gradient(90deg, rgba(5, 27, 51, .94) 0%, rgba(5, 27, 51, .72) 42%, rgba(5, 27, 51, .12) 72%), url('../assets/industries-overview-hero.webp') center / cover no-repeat !important; }
 
 /* About carries the same blue-to-cyan canvas used on the home service section. */
 body:has(.problem) .page-intro {
-  background: linear-gradient(90deg, rgba(8, 27, 42, .82) 0%, rgba(8, 27, 42, .5) 46%, rgba(8, 27, 42, .12) 75%), url('../assets/about-hero-photo.png') center / cover no-repeat !important;
+  background: linear-gradient(90deg, rgba(8, 27, 42, .82) 0%, rgba(8, 27, 42, .5) 46%, rgba(8, 27, 42, .12) 75%), url('../assets/about-hero-photo.webp') center / cover no-repeat !important;
 }
 body:has(.problem) .page-intro h1, body:has(.problem) .page-intro h1 em { color: #fff; }
 body:has(.problem) .page-intro__copy > p:not(.eyebrow), body:has(.problem) .page-intro figcaption { color: rgba(255, 255, 255, .82); }
@@ -33,7 +33,7 @@ body:has(.problem) header .logo img { content: normal; filter: none; }
 body:has(.problem) header nav a, body:has(.problem) header nav a:hover, body:has(.problem) header nav a[aria-current="page"] { color: rgba(255, 255, 255, .94); }
 body:has(.problem) header .nav-cta { color: #fff; border-color: rgba(255, 255, 255, .7); }
 body:has(.problem) header.is-solid { background: #fff; border-bottom-color: rgba(18, 45, 66, .1); }
-body:has(.problem) header.is-solid .logo img { content: url('../assets/logo-praam-light.png'); filter: none; }
+body:has(.problem) header.is-solid .logo img { content: url('../assets/logo-praam-light.webp'); filter: none; }
 body:has(.problem) header.is-solid nav a, body:has(.problem) header.is-solid nav a:hover, body:has(.problem) header.is-solid nav a[aria-current="page"], body:has(.problem) header.is-solid .nav-cta { color: #122d42; }
 body:has(.problem) header.is-solid .nav-cta { border-color: #6e8798; }
 body:has(.problem) .approach {

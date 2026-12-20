@@ -195,7 +195,7 @@
 .contact-mono header nav a:hover,
 .contact-mono header nav a[aria-current="page"] { color: #122d42; }
 .contact-mono header .nav-cta { color: #122d42; border-color: #6e8798; }
-.contact-mono header .logo img { content: url('../assets/logo-praam-light.png'); filter: none; }
+.contact-mono header .logo img { content: url('../assets/logo-praam-light.webp'); filter: none; }
 .contact-mono footer { display: none; }
 
 @media (max-width: 900px) {

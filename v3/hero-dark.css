@@ -9,7 +9,7 @@
   background:
     linear-gradient(90deg, rgba(18, 42, 58, .56) 0%, rgba(18, 42, 58, .36) 42%, rgba(18, 42, 58, .08) 74%),
     linear-gradient(0deg, rgba(8, 26, 38, .22), transparent 58%),
-    url('../assets/praam-hero-woman-glass-light.png') center / cover no-repeat;
+    url('../assets/praam-hero-woman-glass-light.webp') center / cover no-repeat;
 }
 
 .hero-copy {
