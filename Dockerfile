@@ -1,6 +1,6 @@
 FROM nginx:alpine
 
-COPY index.html /usr/share/nginx/html/index.html
+COPY index.html favicon.ico /usr/share/nginx/html/
 COPY services.html industries.html about.html contact.html /usr/share/nginx/html/
 COPY css /usr/share/nginx/html/css
 COPY js /usr/share/nginx/html/js
