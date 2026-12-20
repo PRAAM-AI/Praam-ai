@@ -1,6 +1,6 @@
 FROM nginx:alpine
 
-COPY index.html favicon.ico site.webmanifest /usr/share/nginx/html/
+COPY index.html 404.html favicon.ico site.webmanifest robots.txt sitemap.xml /usr/share/nginx/html/
 COPY services.html products.html industries.html about.html contact.html privacy.html /usr/share/nginx/html/
 COPY css /usr/share/nginx/html/css
 COPY js /usr/share/nginx/html/js

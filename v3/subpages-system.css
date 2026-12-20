@@ -127,3 +127,21 @@ body:has(.page-intro) .page-intro.page-intro--compact { background: var(--praam-
 .status-key { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 22px; padding: 0; margin: 26px 0 0; color: rgba(255, 255, 255, .82); font-size: .85rem; }
 .status-key li { display: flex; align-items: center; gap: 8px; }
 @media (min-width: 901px) { #platforms .offer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Industries: six industries, and "typical uses" with the product and its status. */
+@media (min-width: 901px) { .industry-selector { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.industry-spotlight__uses { padding-left: 24px; border-left: 1px solid #cfe0eb; }
+.industry-spotlight__uses-title { margin: 0 0 4px; color: #409bcb; font-size: .72rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+.industry-spotlight__uses .industry-spotlight__features { padding: 0; border: 0; }
+.industry-spotlight__features li { font-weight: 600; }
+.industry-spotlight__features .use-text { display: block; }
+.industry-spotlight__features .use-product { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 6px; color: #5d7789; font-size: .8rem; font-weight: 700; }
+@media (max-width: 900px) {
+  .industry-spotlight__uses { grid-column: 1 / -1; padding: 18px 0 0; border-left: 0; border-top: 1px solid #cfe0eb; }
+  .industry-spotlight__uses .industry-spotlight__features { display: block; }
+}
+@media (max-width: 620px) { .industry-spotlight__uses { grid-column: auto; } }
+
+.notfound-links { list-style: none; padding: 0; }
+.notfound-links li { padding: 14px 0; border-bottom: 1px solid #dbe6ee; }
+.notfound-links a { font-weight: 800; }
