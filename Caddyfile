@@ -1,8 +1,18 @@
+(security_headers) {
+  header {
+    Strict-Transport-Security "max-age=31536000; includeSubDomains"
+    -Server
+    -Via
+  }
+}
+
 www.praamai.com {
+  import security_headers
   redir https://praamai.com{uri} permanent
 }
 
 praamai.com {
+  import security_headers
   encode gzip zstd
   reverse_proxy web:80
 }

@@ -9,9 +9,10 @@
       content="Get in touch with Praam AI — strategy sessions, pilots, and partnerships. We reply within one business day."
     />
     <link rel="canonical" href="https://praamai.com/contact.html">
-    <link rel="icon" href="favicon.ico" sizes="any">
-    <link rel="icon" href="assets/icon-512.png" type="image/png">
+    <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+    <link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Praam AI">
     <meta property="og:title" content="Get started | Praam AI">
@@ -145,19 +146,7 @@
       </div>
     </footer>
 
-    <script>
-      document.getElementById("contact-form")?.addEventListener("submit", (e) => {
-        e.preventDefault();
-        const b = e.currentTarget.querySelector("button");
-        const t = b.textContent;
-        b.textContent = "Message Received";
-        b.disabled = true;
-        setTimeout(() => {
-          b.textContent = t;
-          b.disabled = false;
-        }, 2200);
-      });
-    </script>
+    <script src="js/contact-form.js" defer></script>
       <script src="js/site-header.js" defer></script>
   </body>
 </html>

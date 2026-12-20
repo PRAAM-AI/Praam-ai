@@ -92,3 +92,5 @@ body:has(#approach) .approach .steps, body:has(#approach) .approach .steps artic
 @media (max-width: 900px) { .industry-selector { grid-template-columns: repeat(2, minmax(0, 1fr)); } .industry-spotlight { grid-template-columns: 1fr 1fr; } .industry-spotlight__features { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); padding: 0; border: 0; border-top: 1px solid #cfe0eb; } }
 @media (max-width: 620px) { .industry-selector, .industry-spotlight { grid-template-columns: 1fr; } .industry-spotlight__features { grid-column: auto; grid-template-columns: 1fr; } }
 @media (max-width: 800px) { .page-intro { min-height: 720px; padding: 130px 0 58px; background-position: 60% center !important; } .page-intro h1 { max-width: none; } .page-intro img { max-height: none; } }
+
+.diff-grid .lead { margin: 0; }

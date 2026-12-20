@@ -1,4 +1,7 @@
-.DS_Store
+**/.DS_Store
+**/._*
 .git
 .gitignore
+.env
+.env.*
 README.md
