@@ -128,3 +128,8 @@ body:has(#approach) .approach .steps, body:has(#approach) .approach .steps artic
 /* The compact intro is always plain navy, even on pages that use the services card grid. */
 body:has(.page-intro) .page-intro.page-intro--compact { background: var(--praam-navy-deep, #0b2435) !important; }
 @media (min-width: 901px) { #lab .offer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.status-pilot { background: #dff1fb; color: #145f83; }
+.status-proto { background: #eee8fb; color: #5a3f99; }
+.status-key { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 22px; padding: 0; margin: 26px 0 0; color: rgba(255, 255, 255, .82); font-size: .85rem; }
+.status-key li { display: flex; align-items: center; gap: 8px; }
+@media (min-width: 901px) { #platforms .offer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
