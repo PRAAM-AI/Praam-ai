@@ -129,3 +129,10 @@ main > section .heading h2,
 
 /* Footer privacy link. */
 .footer-bottom p a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+/* Home: link from the trust list to data & model details. */
+.trust-link { display: inline-block; margin-top: 18px; color: #1677a6; font-size: .9rem; font-weight: 800; }
+
+/* Home: link to the full product list. */
+.all-products { margin: 34px 0 0; text-align: center; }
+.all-products a { color: #7dd3f5; font-weight: 800; font-size: .95rem; }

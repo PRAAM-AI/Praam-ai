@@ -109,3 +109,22 @@ body:has(#approach) .approach .steps, body:has(#approach) .approach .steps artic
 .legal p, .legal li { margin: 0 0 12px; }
 .legal ul { padding-left: 22px; margin: 0 0 12px; }
 .legal a { color: #1d6d93; text-decoration: underline; text-underline-offset: 2px; }
+
+/* About: founders' story continues the "Who we are" section. */
+.story { padding-top: 0 !important; }
+.story .result + .result { margin-top: 16px; }
+
+/* Services: engagement timeline. */
+.engage .step-time { margin: -6px 0 10px !important; color: #7dd3f5 !important; font-size: .8rem !important; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+
+/* Products page. */
+.products--alt { background: #eaf2f8; }
+.offer-grid .card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+.offer-grid .card-top .product-tag { margin: 0; }
+.status-badge { flex: none; padding: 4px 9px; border-radius: 999px; font-size: .68rem; font-weight: 800; letter-spacing: .04em; white-space: nowrap; }
+.status-mvp { background: #e1f3ea; color: #1d6b47; }
+.status-poc { background: #fdf0dc; color: #8a5a12; }
+.status-dev { background: #e9eef3; color: #4c6273; }
+/* The compact intro is always plain navy, even on pages that use the services card grid. */
+body:has(.page-intro) .page-intro.page-intro--compact { background: var(--praam-navy-deep, #0b2435) !important; }
+@media (min-width: 901px) { #lab .offer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
