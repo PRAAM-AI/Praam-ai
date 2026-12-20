@@ -1,6 +1,6 @@
 /* Full-height, image-led introductions that share the home hero's visual language. */
 .page-intro { min-height: 100svh; display: flex; align-items: end; padding: 136px 0 82px; position: relative; isolation: isolate; background-size: cover; background-position: center; }
-.page-intro__grid { display: block; width: 100%; }
+.page-intro__grid { display: block; width: min(1240px, calc(100% - 64px)); margin: 0 auto; }
 .page-intro h1 { max-width: 13ch; font-size: clamp(2.9rem, 4.25vw, 4.65rem); color: #fff; }
 .page-intro h1 em { color: #d6f5ff; }
 .page-intro__copy > p:not(.eyebrow) { max-width: 570px; margin: 22px 0 0; color: rgba(255, 255, 255, .82); font-size: 18px; line-height: 1.6; }
@@ -16,7 +16,6 @@ body:has(.page-intro) header.is-solid { background: #fff; border-bottom-color: r
 body:has(.page-intro) header.is-solid .logo img { content: url('../assets/logo-praam-light.webp'); filter: none; }
 body:has(.page-intro) header.is-solid nav a, body:has(.page-intro) header.is-solid nav a:hover, body:has(.page-intro) header.is-solid nav a[aria-current="page"], body:has(.page-intro) header.is-solid .nav-cta { color: #122d42; }
 body:has(.page-intro) header.is-solid .nav-cta { border-color: #6e8798; }
-body:has(.page-intro) footer { display: none; }
 
 body:has(.offer-grid) .page-intro { background: linear-gradient(90deg, rgba(8, 27, 42, .8) 0%, rgba(8, 27, 42, .48) 46%, rgba(8, 27, 42, .12) 75%), url('../assets/services-hero-photo.webp') center / cover no-repeat !important; }
 body:has(.industries-explorer) .page-intro { background: linear-gradient(90deg, rgba(5, 27, 51, .94) 0%, rgba(5, 27, 51, .72) 42%, rgba(5, 27, 51, .12) 72%), url('../assets/industries-overview-hero.webp') center / cover no-repeat !important; }
@@ -91,6 +90,22 @@ body:has(#approach) .approach .steps, body:has(#approach) .approach .steps artic
 .industry-spotlight__features li::before { content: "✦"; position: absolute; left: 0; color: #409bcb; }
 @media (max-width: 900px) { .industry-selector { grid-template-columns: repeat(2, minmax(0, 1fr)); } .industry-spotlight { grid-template-columns: 1fr 1fr; } .industry-spotlight__features { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); padding: 0; border: 0; border-top: 1px solid #cfe0eb; } }
 @media (max-width: 620px) { .industry-selector, .industry-spotlight { grid-template-columns: 1fr; } .industry-spotlight__features { grid-column: auto; grid-template-columns: 1fr; } }
-@media (max-width: 800px) { .page-intro { min-height: 720px; padding: 130px 0 58px; background-position: 60% center !important; } .page-intro h1 { max-width: none; } .page-intro img { max-height: none; } }
+@media (max-width: 800px) { .page-intro__grid { width: calc(100% - 36px); } .page-intro { min-height: 720px; padding: 130px 0 58px; background-position: 60% center !important; } .page-intro h1 { max-width: none; } .page-intro img { max-height: none; } }
 
 .diff-grid .lead { margin: 0; }
+
+/* Services page: product cards. */
+.products + .services { padding-top: 0; }
+.offer-grid .product-tag { margin: 0 0 10px; text-transform: uppercase; letter-spacing: .12em; font-size: .7rem; font-weight: 800; color: #1d6d93; }
+.offer-grid article { display: flex; flex-direction: column; }
+.offer-grid .card-link { margin-top: auto; padding-top: 16px; color: #1677a6; font-size: .85rem; font-weight: 800; }
+
+/* Compact page intro (privacy policy) and readable legal text. */
+.page-intro--compact { min-height: 0 !important; padding: 150px 0 64px !important; background: var(--praam-navy-deep, #0b2435) !important; }
+.legal { background: #f4f8fb; }
+.legal__body { max-width: 760px; color: #2a3c4a; font-size: 1rem; line-height: 1.7; }
+.legal__updated { color: #5d7383; font-size: .9rem; margin: 0 0 8px; }
+.legal h2 { font-size: 1.45rem; letter-spacing: -.02em; line-height: 1.25; margin: 44px 0 12px; color: #122d42; }
+.legal p, .legal li { margin: 0 0 12px; }
+.legal ul { padding-left: 22px; margin: 0 0 12px; }
+.legal a { color: #1d6d93; text-decoration: underline; text-underline-offset: 2px; }

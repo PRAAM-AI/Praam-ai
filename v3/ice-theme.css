@@ -15,6 +15,8 @@ body { background: var(--ice-0); color: var(--ice-text); }
 .services, .fit { background: var(--ice-50); }
 .offer-grid, .industry-grid, .principle-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin-top: 50px; }
 .offer-grid article, .industry-grid article, .principle-grid article { padding: 26px; border: 1px solid rgba(98, 152, 188, .2); border-radius: 18px; background: rgba(255,255,255,.78); box-shadow: 0 18px 40px rgba(53, 102, 135, .07); }
+/* Every card is a bordered box, so none of them (first in a row included) loses its padding or border. */
+.offer-grid article:nth-child(n), .industry-grid article:nth-child(n), .principle-grid article:nth-child(n) { padding: 26px; border: 1px solid rgba(98, 152, 188, .2); }
 .offer-grid h3, .industry-grid h3, .principle-grid h3 { margin-top: 0; color: var(--ice-900); }
 .offer-grid p, .industry-grid p, .principle-grid p, .offer-grid li, .industry-grid li { color: var(--ice-muted); line-height: 1.6; }
 .offer-grid ul, .industry-grid ul { padding-left: 18px; }

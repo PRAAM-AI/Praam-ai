@@ -90,7 +90,7 @@ body.contact-mono .mono-info h1 {
   line-height: .98;
 }
 
-main > section:not(.hero):not(.page-intro) > .wrap > h2,
+main > section:not(.hero):not(.page-intro):not(.legal) > .wrap > h2,
 main > section .heading h2,
 .operations-outcomes h2,
 .final h2 {
@@ -121,8 +121,11 @@ main > section .heading h2,
 
 @media (max-width: 800px) {
   .hero h1, .page-intro h1, body.contact-mono .mono-info h1 { font-size: clamp(2.65rem, 12vw, 3.6rem); }
-  main > section:not(.hero):not(.page-intro) > .wrap > h2,
+  main > section:not(.hero):not(.page-intro):not(.legal) > .wrap > h2,
   main > section .heading h2,
   .operations-outcomes h2,
   .final h2 { font-size: clamp(2.15rem, 9.5vw, 3rem) !important; }
 }
+
+/* Footer privacy link. */
+.footer-bottom p a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
